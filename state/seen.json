@@ -356,7 +356,15 @@
 "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679": 1796414104.295883,
 "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low": 1796414104.2961519,
 "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/": 1796414104.2964153,
-"https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/": 1796414104.2968574
+"https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/": 1796414104.2968574,
+"https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan": 1796417360.0975163,
+"https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796417360.1009054,
+"https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796417360.1011603,
+"https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796417360.1013565,
+"https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714": 1796417360.1015823,
+"https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf": 1796417360.101844,
+"https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/": 1796417360.1021678,
+"https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/": 1796417360.1025405
 },
 "sent_titles": [
 [
@@ -366,6 +374,14 @@
 [
 "US economy loses 6,000 jobs in November ahead of Fed rate decision",
 1796406330.6425738
+],
+[
+"Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+1796417362.0425932
+],
+[
+"Bitcoin exchange inflows reach highest level since FTX collapse",
+1796417363.8852918
 ]
 ],
 "initialized": true
