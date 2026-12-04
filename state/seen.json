@@ -315,8 +315,18 @@
 "https://thedefiant.io/news/markets/bitcoin-rises-after-us-payrolls-fall-by-6-000": 1796395407.470293,
 "https://thedefiant.io/news/infrastructure/token-terminal-to-buy-artemis-s-crypto-data-business": 1796395407.4703844,
 "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": 1796395407.4705238,
-"https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": 1796395407.4707952
+"https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": 1796395407.4707952,
+"https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade": 1796399154.2069068,
+"https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181": 1796399154.2088497,
+"https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/": 1796399154.2090065,
+"https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance": 1796399154.2092168,
+"https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature": 1796399154.2093344
 },
-"sent_titles": [],
+"sent_titles": [
+[
+"Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+1796399156.1022663
+]
+],
 "initialized": true
 }
