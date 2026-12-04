@@ -1,0 +1,38 @@
+name: Crypto News -> Telegram
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crypto-news
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Quét tin & gửi Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '7' }}
+          MAX_AGE_HOURS: "6"
+          STATE_FILE: state/seen.json
+        run: python3 crypto_news_bot.py
+      - name: Lưu trạng thái tin đã gửi
+        run: |
+          git config user.name  "crypto-news-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || git commit -m "update seen [skip ci]" -q
+          git pull --rebase -q && git push -q || echo "push skipped"
