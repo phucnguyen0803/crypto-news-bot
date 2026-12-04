@@ -367,7 +367,17 @@
 "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/": 1796417360.1025405,
 "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796420485.6023257,
 "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule": 1796420485.6044583,
-"https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": 1796420485.604727
+"https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": 1796420485.604727,
+"https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796424039.6251457,
+"https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739": 1796424039.6276035,
+"https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740": 1796424039.6278296,
+"https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation": 1796424039.6280146,
+"https://cryptoslate.com/uber-now-offers-two-driverless-robotaxi-fleets-in-las-vegas-without-charging-riders-extra/": 1796424039.6282325,
+"https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap": 1796424039.6284957,
+"https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles": 1796424039.6286902,
+"https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses": 1796424039.6288433,
+"https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024": 1796424039.6290052,
+"https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody": 1796424039.629213
 },
 "sent_titles": [
 [
@@ -385,6 +395,10 @@
 [
 "Bitcoin exchange inflows reach highest level since FTX collapse",
 1796417363.8852918
+],
+[
+"Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+1796424041.545615
 ]
 ],
 "initialized": true
