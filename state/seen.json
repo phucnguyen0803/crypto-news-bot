@@ -438,7 +438,14 @@
 "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796481926.1765058,
 "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe": 1796481926.176683,
 "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/": 1796481926.1769369,
-"https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/": 1796484600.981355
+"https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/": 1796484600.981355,
+"https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar": 1796487994.9832454,
+"https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies": 1796487994.986593,
+"https://cryptoslate.com/ohio-data-center-power-costs/": 1796487994.9869373,
+"https://thedefiant.io/news/regulation/iran-orders-halt-to-online-rial-withdrawals-at-8-crypto-exchanges": 1796487994.9874651,
+"https://thedefiant.io/news/blockchains/near-users-can-switch-to-post-quantum-keys-in-place": 1796487994.9877102,
+"https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp": 1796487994.987946,
+"https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core": 1796487994.9881594
 },
 "sent_titles": [
 [
@@ -460,6 +467,10 @@
 [
 "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
 1796424041.545615
+],
+[
+"Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+1796487997.7184772
 ]
 ],
 "initialized": true
