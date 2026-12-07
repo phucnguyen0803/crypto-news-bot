@@ -537,7 +537,34 @@
 "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs": 1796611870.5128424,
 "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run": 1796611870.5129926,
 "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts": 1796611870.513137,
-"https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions": 1796611870.5133164
+"https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions": 1796611870.5133164,
+"https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.7710202,
+"https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.774692,
+"https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.7749734,
+"https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.7751963,
+"https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.775427,
+"https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886": 1796646853.7754426,
+"https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877": 1796646853.7756727,
+"https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872": 1796646853.7759683,
+"https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": 1796646853.7761834,
+"https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime": 1796646853.7761924,
+"https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan": 1796646853.7764075,
+"https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report": 1796646853.7766545,
+"https://cryptoslate.com/oil-rises-after-five-tanker-attacks-off-the-uae-as-bitcoin-faces-a-fed-test/": 1796646853.776878,
+"https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/": 1796646853.7772353,
+"https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/": 1796646853.7775877,
+"https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement": 1796646853.7779324,
+"https://thedefiant.io/news/defi/navi-oracle-switch-will-raise-vsui-and-hasui-debt-values": 1796646853.778131,
+"https://thedefiant.io/news/hacks/iota-pauses-evm-and-cross-chain-messaging-after-usdt-incident": 1796646853.7783601,
+"https://thedefiant.io/news/hacks/chainflip-lays-out-restart-plan-after-12-6m-vault-hack": 1796646853.778566,
+"https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure": 1796646853.778768,
+"https://thedefiant.io/news/blockchains/two-starknet-teams-register-new-code-after-rejections": 1796646853.7789736,
+"https://thedefiant.io/news/cefi/upbit-opens-korean-won-trading-for-starknet-s-strk": 1796646853.7792313,
+"https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan": 1796646853.779442,
+"https://thedefiant.io/news/security/aztec-labs-publishes-code-for-its-oxide-privacy-bridge": 1796646853.779664,
+"https://thedefiant.io/frontier/ai/microsoft-open-sources-freehand-a-one-tool-ai-agent": 1796646853.7799115,
+"https://thedefiant.io/converge/regulation/uk-regulators-set-out-18-point-tokenization-roadmap": 1796646853.7801604,
+"https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins": 1796646853.780395
 },
 "sent_titles": [
 [
@@ -571,6 +598,14 @@
 [
 "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
 1796611872.9686892
+],
+[
+"Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+1796646858.2047596
+],
+[
+"Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+1796646860.051781
 ]
 ],
 "initialized": true
