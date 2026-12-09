@@ -262,11 +262,25 @@ def _parse_json(text):
     return json.loads(re.search(r"\{.*\}", text, re.S).group(0))
 
 
+class _KeepPostRedirect(urllib.request.HTTPRedirectHandler):
+    """Khi bị chuyển hướng (301/302/303/307/308) vẫn gửi lại POST kèm nội dung."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return urllib.request.Request(newurl, data=req.data, method="POST",
+                                      headers={**req.headers, **req.unredirected_hdrs})
+
+
+_opener = urllib.request.build_opener(_KeepPostRedirect)
+
+
 def _post(url, body, headers, timeout=60):
-    req = urllib.request.Request(url, data=json.dumps(body).encode(),
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                  headers={"content-type": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+    with _opener.open(req, timeout=timeout) as r:
+        raw = r.read()
+        try:
+            return json.loads(raw)
+        except Exception:
+            raise RuntimeError(f"HTTP {r.status} tại {r.geturl()} trả về không phải JSON: {raw[:200]!r}")
 
 
 def ai_eval(item, prices):
@@ -292,7 +306,8 @@ def ai_eval(item, prices):
                 out = _post("https://models.github.ai/inference/chat/completions",
                             {"model": m, "temperature": 0.2, "max_tokens": 800,
                              "messages": [{"role": "user", "content": prompt}]},
-                            {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+                            {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                             "X-GitHub-Api-Version": "2022-11-28"})
                 return _parse_json(out["choices"][0]["message"]["content"])
             except urllib.error.HTTPError as e:
                 print(f"[cảnh báo] GitHub Models {m}: {e.code} {e.read()[:200]!r}", file=sys.stderr)
@@ -327,9 +342,12 @@ def format_msg(cluster, prices):
     if ev:
         title, summ = ev.get("tieu_de_vi") or main["title"], ev.get("tom_tat_vi") or ""
     else:
-        title, summ = google_vi(main["title"]), google_vi(main["summary"][:300])
+        title = google_vi(main["title"])
+        summ = "" if similar(main["summary"], main["title"]) else google_vi(main["summary"][:300])
 
     lines = [f"<b>{level}</b> · {cats}", "", f"<b>{e(title)}</b>"]
+    if summ and similar(summ, title):
+        summ = ""
     if summ:
         lines.append(e(summ))
     lines.append(f"<i>EN: {e(main['title'])}</i>")
