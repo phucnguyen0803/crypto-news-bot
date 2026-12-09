@@ -886,7 +886,17 @@
 "https://thedefiant.io/news/defi/thorchain-nodes-approve-fix-for-swap-halts-on-three-chains": 1796841561.031462,
 "https://thedefiant.io/news/security/thorchain-targets-friday-for-upgrade-with-rujira-patch": 1796841561.0316293,
 "https://thedefiant.io/frontier/regulation/us-adds-megaspeed-associate-to-nvidia-chip-smuggling-case": 1796841561.0318267,
-"https://thedefiant.io/news/security/pendle-adds-exit-caps-to-limit-damage-from-exploits": 1796841561.0319872
+"https://thedefiant.io/news/security/pendle-adds-exit-caps-to-limit-damage-from-exploits": 1796841561.0319872,
+"https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796843428.4074214,
+"https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681": 1796843428.4097133,
+"https://cryptoslate.com/a-960-person-study-exposes-the-limits-of-ais-productivity-promise/": 1796843428.4099708,
+"https://thedefiant.io/news/defi/aave-labs-proposes-usat-for-up-to-80-of-app-vault": 1796843428.410256,
+"https://thedefiant.io/frontier/ai/magic-exits-frontier-ai-race-to-focus-on-alignment": 1796843428.4104092,
+"https://thedefiant.io/frontier/ai/exa-raises-500-million-to-take-ai-search-beyond-the-web": 1796843428.4105763,
+"https://thedefiant.io/frontier/ai/rivian-puts-its-own-driving-chip-in-cars-and-servers": 1796843428.4107294,
+"https://thedefiant.io/frontier/ai/aws-adds-checkout-to-agentcore-shopping-assistants": 1796843428.4108808,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1796843428.4110663,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": 1796843428.411184
 },
 "sent_titles": [
 [
@@ -960,6 +970,14 @@
 [
 "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
 1796817049.669744
+],
+[
+"Federal Reserve issues FOMC statement",
+1796843431.607179
+],
+[
+"Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+1796843433.691618
 ]
 ],
 "initialized": true
