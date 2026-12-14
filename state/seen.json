@@ -1,18 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796611870.5086558,
-"https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796611870.5110538,
-"https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796611870.51124,
-"https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": 1796611870.5115113,
-"https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": 1796611870.5117018,
-"https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/": 1796611870.5119555,
-"https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security": 1796611870.512274,
-"https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review": 1796611870.5124705,
-"https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges": 1796611870.5126586,
-"https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs": 1796611870.5128424,
-"https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run": 1796611870.5129926,
-"https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts": 1796611870.513137,
-"https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions": 1796611870.5133164,
 "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.7710202,
 "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.774692,
 "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1796646853.7749734,
@@ -762,13 +749,25 @@
 "https://cryptoslate.com/xrp-ledger-lending-validator-vote/": 1797199700.3727584,
 "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/": 1797199700.37276,
 "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades": 1797199700.372764,
-"https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says": 1797199700.3727655
+"https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says": 1797199700.3727655,
+"https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5000665,
+"https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5022628,
+"https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5024369,
+"https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5024385,
+"https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5024405,
+"https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095": 1797242386.5024488,
+"https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087": 1797242386.5026255,
+"https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": 1797242386.5028055,
+"https://cryptoslate.com/bitcoin-faces-a-new-fed-independence-test-as-trump-renews-pressure-on-lisa-cook/": 1797242386.5030031,
+"https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low": 1797242386.5032735,
+"https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants": 1797242386.5034394,
+"https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review": 1797242386.503603,
+"https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17": 1797242386.5037189,
+"https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks": 1797242386.5039074,
+"https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot": 1797242386.5039093,
+"https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers": 1797242386.5039103
 },
 "sent_titles": [
-[
-"US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
-1796611872.9686892
-],
 [
 "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
 1796646858.2047596
@@ -844,6 +843,10 @@
 [
 "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
 1797091643.9396734
+],
+[
+"Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+1797242390.7091446
 ]
 ],
 "initialized": true
