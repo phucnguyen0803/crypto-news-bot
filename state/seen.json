@@ -754,7 +754,36 @@
 "https://thedefiant.io/news/blockchains/ethereum-s-pq-orbit-devnet-reaches-post-quantum-finality": 1797537591.292828,
 "https://thedefiant.io/converge/tradfi-and-fintech/interactive-brokers-adds-weekend-trading-for-us-stocks": 1797537591.2930515,
 "https://thedefiant.io/frontier/regulation/lutnick-calls-bessent-wrong-in-megaspeed-exchange": 1797537591.2932754,
-"https://thedefiant.io/podcasts-and-videos/podcast/will-tokenization-prevent-the-next-2008-crisis-or-nuva-labs-black-lake": 1797537591.2934942
+"https://thedefiant.io/podcasts-and-videos/podcast/will-tokenization-prevent-the-next-2008-crisis-or-nuva-labs-black-lake": 1797537591.2934942,
+"https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797550398.6094618,
+"https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797550398.6133218,
+"https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797550398.6135962,
+"https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797550398.6138568,
+"https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": 1797550398.6141346,
+"https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1797550398.6144156,
+"https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": 1797550398.6147358,
+"https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china": 1797550398.6150181,
+"https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack": 1797550398.6153178,
+"https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": 1797550398.615531,
+"https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/": 1797550398.6158433,
+"https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/": 1797550398.6161354,
+"https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire": 1797550398.6164472,
+"https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits": 1797550398.6166306,
+"https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings": 1797550398.6168823,
+"https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion": 1797550398.6170683,
+"https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program": 1797550398.6172807,
+"https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4": 1797550398.6174586,
+"https://thedefiant.io/frontier/ai/microsoft-skipped-copilot-seat-count-in-october-earnings": 1797550398.6176553,
+"https://thedefiant.io/frontier/ai/mercor-says-customers-paused-projects-after-security-incident": 1797550398.6178741,
+"https://thedefiant.io/converge/tradfi-and-fintech/figure-closes-bond-deal-backed-by-tokenized-auto-loans": 1797550398.6180437,
+"https://thedefiant.io/frontier/ai/claude-brings-voice-dictation-to-other-desktop-apps": 1797550398.6182575,
+"https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe": 1797550398.6184356,
+"https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record": 1797550398.6186364,
+"https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": 1797550398.6188507,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1797550398.6188612,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": 1797550398.6192582,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1797550398.6192603,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": 1797550398.6192622
 },
 "sent_titles": [
 [
@@ -832,6 +861,10 @@
 [
 "Sherrod Brown Picked to Lead Senate Agriculture Panel",
 1797537599.3812895
+],
+[
+"Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+1797550402.627948
 ]
 ],
 "initialized": true
