@@ -725,7 +725,19 @@
 "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality": 1797475037.1081612,
 "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals": 1797475037.108276,
 "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1797475037.1084476,
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": 1797475037.1084487
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": 1797475037.1084487,
+"https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797497627.240515,
+"https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797497627.2431207,
+"https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797497627.2433708,
+"https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": 1797497627.2435822,
+"https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797497627.2437348,
+"https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/": 1797497627.2440634,
+"https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network": 1797497627.2443807,
+"https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc": 1797497627.2445273,
+"https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift": 1797497627.2446756,
+"https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading": 1797497627.2448678,
+"https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8": 1797497627.2450423,
+"https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill": 1797497627.2451851
 },
 "sent_titles": [
 [
@@ -795,6 +807,10 @@
 [
 "Four States Sue to Halt Training of High-Risk AI Models",
 1797459565.340986
+],
+[
+"Brazil’s Senate Passes Crypto Customer Protection Bill",
+1797497630.1446009
 ]
 ],
 "initialized": true
