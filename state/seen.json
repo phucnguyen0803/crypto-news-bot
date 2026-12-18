@@ -738,7 +738,40 @@
 "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident": 1797583985.9470143,
 "https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt": 1797583985.947148,
 "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates": 1797583985.9472656,
-"https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5": 1797583985.94744
+"https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5": 1797583985.94744,
+"https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9155064,
+"https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9177988,
+"https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9179757,
+"https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9181592,
+"https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9182994,
+"https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108": 1797608220.9184737,
+"https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121": 1797608220.9186208,
+"https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092": 1797608220.9187958,
+"https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093": 1797608220.9190154,
+"https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": 1797608220.9191952,
+"https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi": 1797608220.9192119,
+"https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas": 1797608220.9193976,
+"https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend": 1797608220.919572,
+"https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone": 1797608220.9197602,
+"https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal": 1797608220.9199233,
+"https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/": 1797608220.9201026,
+"https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/": 1797608220.9203844,
+"https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/": 1797608220.9206476,
+"https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/": 1797608220.920923,
+"https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/": 1797608220.9211755,
+"https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/": 1797608220.9214265,
+"https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure": 1797608220.9214303,
+"https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement": 1797608220.921577,
+"https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip": 1797608220.921704,
+"https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach": 1797608220.9218817,
+"https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base": 1797608220.9220393,
+"https://thedefiant.io/frontier/ai/nvidia-asks-ai-clouds-to-report-export-violations-cnbc": 1797608220.9222147,
+"https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations": 1797608220.9223454,
+"https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027": 1797608220.9224937,
+"https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back": 1797608220.9226558,
+"https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts": 1797608220.9228003,
+"https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools": 1797608220.922988,
+"https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial": 1797608220.9231548
 },
 "sent_titles": [
 [
@@ -824,6 +857,14 @@
 [
 "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
 1797583993.875096
+],
+[
+"OKX credits regulated derivatives for its European volume surge",
+1797608224.498179
+],
+[
+"Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+1797608227.65685
 ]
 ],
 "initialized": true
