@@ -771,7 +771,42 @@
 "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back": 1797608220.9226558,
 "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts": 1797608220.9228003,
 "https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools": 1797608220.922988,
-"https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial": 1797608220.9231548
+"https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial": 1797608220.9231548,
+"https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797624291.2597978,
+"https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171": 1797624291.2630856,
+"https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159": 1797624291.2634025,
+"https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling": 1797624291.2635906,
+"https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach": 1797624291.2638001,
+"https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy": 1797624291.2640562,
+"https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/": 1797624291.2643292,
+"https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/": 1797624291.2646942,
+"https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/": 1797624291.265079,
+"https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/": 1797624291.2654562,
+"https://thedefiant.io/frontier/regulation/nvidia-pushed-to-ease-us-chip-export-curbs-times-reports": 1797624291.265989,
+"https://thedefiant.io/news/hacks/bloomberg-links-cita-lab-to-6-3-billion-binance-hack": 1797624291.2662652,
+"https://thedefiant.io/frontier/ai/states-win-limits-on-chat-transfers-in-character-ai-sale": 1797624291.2664707,
+"https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code": 1797624291.2667243,
+"https://thedefiant.io/frontier/ai/anthropic-updates-prototype-to-flag-ai-model-swaps": 1797624291.2668862,
+"https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs": 1797624291.2670867,
+"https://thedefiant.io/frontier/ai/oak-ridge-marks-opening-of-lux-ai-supercomputer": 1797624291.2673297,
+"https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions": 1797624291.2675805,
+"https://thedefiant.io/frontier/technology/amazon-to-add-zipline-drone-deliveries-alongside-prime-air": 1797624291.2678192,
+"https://thedefiant.io/frontier/technology/us-adds-megaspeed-indonesia-to-export-blacklist": 1797624291.2680438,
+"https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions": 1797624291.268229,
+"https://thedefiant.io/frontier/ai/google-s-gemini-helium-ties-opus-5-5-for-less-in-benchmark": 1797624291.2684495,
+"https://thedefiant.io/news/security/swedish-police-warn-crypto-holders-after-robbery-spate": 1797624291.2686996,
+"https://thedefiant.io/news/blockchains/iota-evm-to-shut-down-jan-31-as-withdrawals-reopen": 1797624291.2689412,
+"https://thedefiant.io/converge/regulation/cftc-prediction-market-plan-worries-wall-street-firms": 1797624291.2691374,
+"https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit": 1797624291.2693698,
+"https://thedefiant.io/frontier/technology/jpmorgan-bofa-join-412m-loan-for-new-york-chip-plant": 1797624291.269585,
+"https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs": 1797624291.2698345,
+"https://thedefiant.io/news/defi/lido-dao-asked-to-cover-2-038-eth-after-reported-rescue": 1797624291.2700315,
+"https://thedefiant.io/converge/cefi/robinhood-brings-crypto-orders-to-chatgpt-with-app-approval": 1797624291.2702887,
+"https://thedefiant.io/news/security/coinbase-drops-id-vendor-au10tix-after-data-breach": 1797624291.2704923,
+"https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot": 1797624291.2706585,
+"https://thedefiant.io/news/security/safedao-forum-post-proposes-new-treasury-defense-rules": 1797624291.2708921,
+"https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2": 1797624291.271072,
+"https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": 1797624291.2713454
 },
 "sent_titles": [
 [
@@ -865,6 +900,10 @@
 [
 "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
 1797608227.65685
+],
+[
+"Coinbase Drops Identity Verification Provider After Customer Data Breach",
+1797624294.4596634
 ]
 ],
 "initialized": true
