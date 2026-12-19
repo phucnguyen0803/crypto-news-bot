@@ -750,7 +750,8 @@
 "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm": 1797669674.3382564,
 "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": 1797669674.338257,
 "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1797669674.3382576,
-"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm": 1797669674.3382585
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm": 1797669674.3382585,
+"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained": 1797691428.6515007
 },
 "sent_titles": [
 [
@@ -852,6 +853,10 @@
 [
 "Dutch Watchdog Counts 500-Plus Cyber Breaches in One Week",
 1797637155.9990568
+],
+[
+"Panoptic Halts V2 Options Markets After Funds Drained",
+1797691431.940549
 ]
 ],
 "initialized": true
