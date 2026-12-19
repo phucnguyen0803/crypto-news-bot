@@ -1,35 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797091638.66036,
-"https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797091638.6639557,
-"https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797091638.6639614,
-"https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": 1797091638.6639748,
-"https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography": 1797091638.663985,
-"https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/": 1797091638.6641989,
-"https://cryptoslate.com/echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report/": 1797091638.6645844,
-"https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/": 1797091638.6650612,
-"https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/": 1797091638.6653957,
-"https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/": 1797091638.665741,
-"https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/": 1797091638.6662037,
-"https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/": 1797091638.666206,
-"https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/": 1797091638.6662078,
-"https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest": 1797091638.6662111,
-"https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit": 1797091638.6664608,
-"https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai": 1797091638.6666863,
-"https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31": 1797091638.666946,
-"https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit": 1797091638.6669476,
-"https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks": 1797091638.666949,
-"https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning": 1797091638.6669505,
-"https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds": 1797091638.6669517,
-"https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor": 1797091638.6669533,
-"https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion": 1797091638.666955,
-"https://thedefiant.io/frontier/regulation/house-bill-would-require-registration-for-some-ai-uploads-and-downloads": 1797091638.6669567,
-"https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves": 1797091638.6669579,
-"https://thedefiant.io/frontier/ai/openai-s-gpt-5-2-turns-one-with-two-api-versions-left": 1797091638.6669593,
-"https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default": 1797091638.6669607,
-"https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": 1797091638.6669865,
-"https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": 1797091638.6669908,
-"https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": 1797091638.6669986,
 "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797143147.299349,
 "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797143147.2993581,
 "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797143147.2993605,
@@ -751,13 +721,16 @@
 "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": 1797669674.338257,
 "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1797669674.3382576,
 "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm": 1797669674.3382585,
-"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained": 1797691428.6515007
+"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained": 1797691428.6515007,
+"https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797706498.7739315,
+"https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027": 1797706498.7761781,
+"https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/": 1797706498.7763574,
+"https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797706498.776635,
+"https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/": 1797706498.7769804,
+"https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/": 1797706498.7773204,
+"https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits": 1797706498.7775488
 },
 "sent_titles": [
-[
-"The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
-1797091643.9396734
-],
 [
 "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
 1797242390.7091446
@@ -857,6 +830,10 @@
 [
 "Panoptic Halts V2 Options Markets After Funds Drained",
 1797691431.940549
+],
+[
+"Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
+1797706501.3322973
 ]
 ],
 "initialized": true
