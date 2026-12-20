@@ -1,25 +1,5 @@
 {
 "seen": {
-"https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": 1797143147.299349,
-"https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": 1797143147.2993581,
-"https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": 1797143147.2993605,
-"https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/": 1797143147.2993798,
-"https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/": 1797143147.299381,
-"https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/": 1797143147.299382,
-"https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/": 1797143147.299383,
-"https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/": 1797143147.299384,
-"https://cryptoslate.com/24-hour-stock-trading-hidden-costs/": 1797143147.299385,
-"https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption": 1797143147.2993882,
-"https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue": 1797143147.301734,
-"https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa": 1797143147.301738,
-"https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low": 1797143147.3017392,
-"https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim": 1797143147.3017402,
-"https://thedefiant.io/news/defi/rates-exchange-opens-aave-borrow-rate-swaps-on-base": 1797143147.3017414,
-"https://thedefiant.io/news/defi/predict-fun-plans-about-175-000-usdt-payout-after-outage": 1797143147.3017428,
-"https://thedefiant.io/converge/tradfi-and-fintech/pollak-revisits-citi-s-stablecoin-payments-on-base": 1797143147.301744,
-"https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in": 1797143147.301745,
-"https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk": 1797143147.3017457,
-"https://thedefiant.io/news/security/1-586-billion-kas-moves-after-ledger-s-kaspa-patch": 1797143147.3017466,
 "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665457,
 "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665528,
 "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665566,
@@ -748,7 +728,16 @@
 "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem": 1797745447.9835417,
 "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools": 1797745447.9837043,
 "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus": 1797745447.9838781,
-"https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice": 1797745447.9840903
+"https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice": 1797745447.9840903,
+"https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797765258.0353363,
+"https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797765258.0387497,
+"https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/": 1797765258.0389678,
+"https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/": 1797765258.0393577,
+"https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/": 1797765258.0398269,
+"https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/": 1797765258.040157,
+"https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning": 1797765258.0404844,
+"https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania": 1797765258.0406744,
+"https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests": 1797765258.0408728
 },
 "sent_titles": [
 [
@@ -854,6 +843,10 @@
 [
 "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
 1797706501.3322973
+],
+[
+"EU Escalates MiCA Cases Against Poland and Romania",
+1797765260.4757621
 ]
 ],
 "initialized": true
