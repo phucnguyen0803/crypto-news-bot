@@ -1,21 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665457,
-"https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665528,
-"https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797199700.3665566,
-"https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": 1797199700.3665721,
-"https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": 1797199700.3710663,
-"https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix": 1797199700.3713894,
-"https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/": 1797199700.3714082,
-"https://cryptoslate.com/who-gets-money-crypto-liquidations/": 1797199700.371739,
-"https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/": 1797199700.3723538,
-"https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/": 1797199700.372751,
-"https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/": 1797199700.3727543,
-"https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/": 1797199700.3727565,
-"https://cryptoslate.com/xrp-ledger-lending-validator-vote/": 1797199700.3727584,
-"https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/": 1797199700.37276,
-"https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades": 1797199700.372764,
-"https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says": 1797199700.3727655,
 "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5000665,
 "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5022628,
 "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797242386.5024369,
@@ -755,7 +739,14 @@
 "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now": 1797797453.7866948,
 "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore": 1797797453.7868595,
 "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china": 1797797453.7869837,
-"https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum": 1797797453.7871053
+"https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum": 1797797453.7871053,
+"https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797809859.6650498,
+"https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797809859.667319,
+"https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797809859.6675444,
+"https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger": 1797809859.6678154,
+"https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments": 1797809859.6679764,
+"https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold": 1797809859.6681528,
+"https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains": 1797809859.6683717
 },
 "sent_titles": [
 [
