@@ -737,7 +737,25 @@
 "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/": 1797765258.040157,
 "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning": 1797765258.0404844,
 "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania": 1797765258.0406744,
-"https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests": 1797765258.0408728
+"https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests": 1797765258.0408728,
+"https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.782418,
+"https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846649,
+"https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846692,
+"https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": 1797797453.7846785,
+"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797797453.7848728,
+"https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months": 1797797453.7850356,
+"https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/": 1797797453.785254,
+"https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797797453.7854974,
+"https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797797453.7857506,
+"https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797797453.7859979,
+"https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/": 1797797453.7863073,
+"https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/": 1797797453.7865338,
+"https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/": 1797797453.7865362,
+"https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack": 1797797453.786538,
+"https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now": 1797797453.7866948,
+"https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore": 1797797453.7868595,
+"https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china": 1797797453.7869837,
+"https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum": 1797797453.7871053
 },
 "sent_titles": [
 [
@@ -847,6 +865,14 @@
 [
 "EU Escalates MiCA Cases Against Poland and Romania",
 1797765260.4757621
+],
+[
+"North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+1797797456.53519
+],
+[
+"MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
+1797797461.618321
 ]
 ],
 "initialized": true
