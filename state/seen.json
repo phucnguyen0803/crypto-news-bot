@@ -748,7 +748,33 @@
 "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold": 1797809859.6681528,
 "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains": 1797809859.6683717,
 "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797820865.921098,
-"https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote": 1797820865.924815
+"https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote": 1797820865.924815,
+"https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797846304.2801383,
+"https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797846304.2830656,
+"https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797846304.2832596,
+"https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255": 1797846304.283409,
+"https://cryptoslate.com/kyrgyzstans-crypto-ambitions-collide-with-europes-war-on-russian-sanctions-evasion/": 1797846304.2835948,
+"https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits": 1797846304.2838957,
+"https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads": 1797846304.2840433,
+"https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule": 1797846304.2841861,
+"https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale": 1797846304.2843614,
+"https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline": 1797846304.284517,
+"https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc": 1797846304.2846692,
+"https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027": 1797846304.2848089,
+"https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft": 1797846304.284948,
+"https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts": 1797846304.2851293,
+"https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits": 1797846304.2852612,
+"https://thedefiant.io/converge/regulation/sec-staff-give-equiniti-s-digital-share-bridge-relief": 1797846304.2854118,
+"https://thedefiant.io/frontier/ai/openai-faces-tougher-terms-on-new-chip-backed-loans-ft": 1797846304.2855716,
+"https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access": 1797846304.2857413,
+"https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief": 1797846304.2859097,
+"https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant": 1797846304.286059,
+"https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block": 1797846304.2860606,
+"https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack": 1797846304.2860615,
+"https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption": 1797846304.2860625,
+"https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription": 1797846304.2860634,
+"https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin": 1797846304.2860646,
+"https://thedefiant.io/news/tokens/bitway-s-btw-token-tumbles-56-in-just-over-eight-days": 1797846304.2860656
 },
 "sent_titles": [
 [
@@ -866,6 +892,14 @@
 [
 "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
 1797797461.618321
+],
+[
+"Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+1797846307.6618862
+],
+[
+"Bitget secures MiCA license in Austria, eyes European expansion",
+1797846310.3125424
 ]
 ],
 "initialized": true
