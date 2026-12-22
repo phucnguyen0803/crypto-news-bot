@@ -792,7 +792,38 @@
 "https://thedefiant.io/news/defi/aave-labs-proposes-legacy-status-for-older-releases": 1797955297.143893,
 "https://thedefiant.io/frontier/regulation/china-summons-memory-chipmakers-over-us-curbs-ft": 1797955297.144093,
 "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting": 1797955297.1440942,
-"https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee": 1797955297.144121
+"https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee": 1797955297.144121,
+"https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797974694.395237,
+"https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797974694.3976839,
+"https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797974694.3978899,
+"https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797974694.3980815,
+"https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797974694.3982284,
+"https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593": 1797974694.3984282,
+"https://decrypt.co/385506/five-best-performing-crypto-stocks-2026": 1797974694.3986123,
+"https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai": 1797974694.3988106,
+"https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet": 1797974694.3990285,
+"https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/": 1797974694.39919,
+"https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/": 1797974694.399469,
+"https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/": 1797974694.3997564,
+"https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/": 1797974694.4000611,
+"https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/": 1797974694.4003909,
+"https://thedefiant.io/frontier/markets/anthropic-shares-slide-11-from-record-close-in-two-sessions": 1797974694.4006844,
+"https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2": 1797974694.4009185,
+"https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders": 1797974694.401079,
+"https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash": 1797974694.401266,
+"https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16": 1797974694.4014263,
+"https://thedefiant.io/frontier/ai/openai-discloses-nearly-six-week-pause-on-one-model-s-agent-fleets": 1797974694.4015946,
+"https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai": 1797974694.4017966,
+"https://thedefiant.io/frontier/ai/prime-intellect-says-ai-ran-a-1-024-gpu-training-cluster": 1797974694.4019444,
+"https://thedefiant.io/frontier/ai/openai-requires-safety-cases-for-all-research-inference": 1797974694.4021342,
+"https://thedefiant.io/frontier/ai/metr-warns-of-sabotage-risk-from-anthropic-s-ai-agents": 1797974694.4022946,
+"https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft": 1797974694.40247,
+"https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip": 1797974694.402647,
+"https://thedefiant.io/converge/tradfi-and-fintech/openrouter-lets-ai-agents-buy-credits-with-stablecoins": 1797974694.4028025,
+"https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates": 1797974694.4029589,
+"https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade": 1797974694.4031298,
+"https://thedefiant.io/frontier/ai/anthropic-lets-claude-save-and-reuse-website-logins": 1797974694.4032707,
+"https://thedefiant.io/frontier/ai/figure-unveils-lab-where-400-robots-train-as-a-fleet": 1797974694.40343
 },
 "sent_titles": [
 [
@@ -926,6 +957,14 @@
 [
 "CFTC Sues California Over Bid to Block Kalshi Sports Trades",
 1797955300.6540253
+],
+[
+"CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+1797974697.1671
+],
+[
+"Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+1797974699.785208
 ]
 ],
 "initialized": true
