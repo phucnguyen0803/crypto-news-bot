@@ -823,7 +823,36 @@
 "https://thedefiant.io/frontier/technology/amazon-backs-960-megawatt-nuclear-plan-at-beaver-valley": 1797881548.37586,
 "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana": 1797881548.3758612,
 "https://thedefiant.io/news/defi/venus-proposes-winding-down-lending-on-three-chains": 1797881548.3758628,
-"https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million": 1797881548.3758855
+"https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million": 1797881548.3758855,
+"https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.0189576,
+"https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.022416,
+"https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.0226498,
+"https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.0228782,
+"https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.023121,
+"https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.0233448,
+"https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797904254.0235586,
+"https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": 1797904254.0235717,
+"https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": 1797904254.02378,
+"https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/": 1797904254.024096,
+"https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/": 1797904254.024408,
+"https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/": 1797904254.0248191,
+"https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/": 1797904254.0251794,
+"https://cryptoslate.com/decentralized-ai-takes-aim-at-big-techs-computing-advantage-with-deepseek-experiment/": 1797904254.0256991,
+"https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack": 1797904254.026083,
+"https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute": 1797904254.026305,
+"https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight": 1797904254.0265691,
+"https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet": 1797904254.0267923,
+"https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites": 1797904254.0269568,
+"https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up": 1797904254.0271854,
+"https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios": 1797904254.0273874,
+"https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test": 1797904254.027635,
+"https://thedefiant.io/frontier/ai/openai-details-tighter-controls-for-gpt-6-2-cyber": 1797904254.0278728,
+"https://thedefiant.io/frontier/ai/openai-rolls-out-gpt-6-2-cyber-to-select-security-teams": 1797904254.0281174,
+"https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks": 1797904254.0283206,
+"https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price": 1797904254.0285683,
+"https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits": 1797904254.0288057,
+"https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core": 1797904254.0290651,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": 1797904254.029279
 },
 "sent_titles": [
 [
@@ -957,6 +986,10 @@
 [
 "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
 1797881555.9461062
+],
+[
+"Kansas Declares Disaster After Unemployment System Hack",
+1797904257.439039
 ]
 ],
 "initialized": true
