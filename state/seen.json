@@ -727,7 +727,29 @@
 "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk": 1798039777.3715758,
 "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa": 1798039777.3715901,
 "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": 1798039777.3715944,
-"https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently": 1798039777.3715959
+"https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently": 1798039777.3715959,
+"https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798059151.4775152,
+"https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798059151.4807062,
+"https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798059151.480951,
+"https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798059151.4811735,
+"https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028": 1798059151.481373,
+"https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563": 1798059151.4815671,
+"https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors": 1798059151.4820378,
+"https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/": 1798059151.4823394,
+"https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/": 1798059151.4827569,
+"https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/": 1798059151.4832454,
+"https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/": 1798059151.4837108,
+"https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/": 1798059151.4843142,
+"https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/": 1798059151.4847107,
+"https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core": 1798059151.485225,
+"https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others": 1798059151.4854279,
+"https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers": 1798059151.4856217,
+"https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms": 1798059151.4858017,
+"https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts": 1798059151.4860442,
+"https://thedefiant.io/frontier/markets/anthropic-shares-jump-9-6-erasing-tuesday-s-loss": 1798059151.486254,
+"https://thedefiant.io/news/infrastructure/axelar-sets-earlier-deadline-to-bridge-out-of-scroll": 1798059151.4864771,
+"https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": 1798059151.4866958,
+"https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american": 1798059151.486701
 },
 "sent_titles": [
 [
@@ -853,6 +875,10 @@
 [
 "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
 1797989873.3035011
+],
+[
+"Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+1798059153.594497
 ]
 ],
 "initialized": true
