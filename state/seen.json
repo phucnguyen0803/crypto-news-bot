@@ -823,7 +823,26 @@
 "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates": 1797974694.4029589,
 "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade": 1797974694.4031298,
 "https://thedefiant.io/frontier/ai/anthropic-lets-claude-save-and-reuse-website-logins": 1797974694.4032707,
-"https://thedefiant.io/frontier/ai/figure-unveils-lab-where-400-robots-train-as-a-fleet": 1797974694.40343
+"https://thedefiant.io/frontier/ai/figure-unveils-lab-where-400-robots-train-as-a-fleet": 1797974694.40343,
+"https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797989869.2479305,
+"https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797989869.2503765,
+"https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": 1797989869.250549,
+"https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/": 1797989869.2506883,
+"https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/": 1797989869.2510157,
+"https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/": 1797989869.251292,
+"https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/": 1797989869.2515996,
+"https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill": 1797989869.251889,
+"https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam": 1797989869.252088,
+"https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface": 1797989869.252264,
+"https://thedefiant.io/frontier/technology/pjm-s-projected-capacity-gap-more-than-doubles-to-16-3-gw": 1797989869.2524526,
+"https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security": 1797989869.2526467,
+"https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident": 1797989869.2528133,
+"https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies": 1797989869.2529495,
+"https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee": 1797989869.253145,
+"https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally": 1797989869.253368,
+"https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude": 1797989869.2535655,
+"https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely": 1797989869.253706,
+"https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5": 1797989869.253883
 },
 "sent_titles": [
 [
@@ -965,6 +984,10 @@
 [
 "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
 1797974699.785208
+],
+[
+"BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+1797989873.3035011
 ]
 ],
 "initialized": true
