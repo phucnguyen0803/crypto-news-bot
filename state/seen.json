@@ -1,17 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797497627.240515,
-"https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797497627.2431207,
-"https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": 1797497627.2433708,
-"https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": 1797497627.2435822,
-"https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": 1797497627.2437348,
-"https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer/": 1797497627.2440634,
-"https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network": 1797497627.2443807,
-"https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc": 1797497627.2445273,
-"https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift": 1797497627.2446756,
-"https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading": 1797497627.2448678,
-"https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8": 1797497627.2450423,
-"https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill": 1797497627.2451851,
 "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797521979.3240206,
 "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797521979.3275886,
 "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797521979.3278282,
@@ -685,13 +673,34 @@
 "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack": 1798097314.0949752,
 "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack": 1798097314.0951266,
 "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc": 1798097314.0952568,
-"https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": 1798097314.0952845
+"https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": 1798097314.0952845,
+"https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798124606.6666765,
+"https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798124606.6695895,
+"https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798124606.669768,
+"https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121": 1798124606.6699982,
+"https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681": 1798124606.6702237,
+"https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market": 1798124606.6702335,
+"https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/": 1798124606.6704752,
+"https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/": 1798124606.670804,
+"https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/": 1798124606.6712263,
+"https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/": 1798124606.671541,
+"https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/": 1798124606.6720235,
+"https://cryptoslate.com/ripples-rlusd-issuer-could-qualify-for-a-one-year-genius-act-stablecoin-exemption/": 1798124606.6723287,
+"https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions": 1798124606.6723354,
+"https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack": 1798124606.6725411,
+"https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization": 1798124606.6727006,
+"https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network": 1798124606.672897,
+"https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses": 1798124606.6731007,
+"https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs": 1798124606.6732652,
+"https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement": 1798124606.6734629,
+"https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit": 1798124606.6736295,
+"https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen": 1798124606.6738157,
+"https://thedefiant.io/frontier/ai/sk-hynix-plans-10-billion-ai-and-chip-fund-investment": 1798124606.6738183,
+"https://thedefiant.io/frontier/regulation/singapore-to-charge-megaspeed-over-alleged-criminal-proceeds": 1798124606.6738195,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1798124606.673859,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": 1798124606.6738603
 },
 "sent_titles": [
-[
-"Brazil’s Senate Passes Crypto Customer Protection Bill",
-1797497630.1446009
-],
 [
 "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
 1797521982.40484
@@ -807,6 +816,10 @@
 [
 "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
 1798074639.6320453
+],
+[
+"US Treasury finalizes rules for state oversight of stablecoins",
+1798124611.0343475
 ]
 ],
 "initialized": true
