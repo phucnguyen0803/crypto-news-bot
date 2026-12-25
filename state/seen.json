@@ -1,14 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797561745.0113564,
-"https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797561745.015089,
-"https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": 1797561745.0153372,
-"https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": 1797561745.0156763,
-"https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": 1797561745.0160537,
-"https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing": 1797561745.0164385,
-"https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview": 1797561745.0166981,
-"https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports": 1797561745.0168865,
-"https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff": 1797561745.0170944,
 "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797583985.9431708,
 "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797583985.9454615,
 "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583985.9456542,
@@ -593,7 +584,15 @@
 "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading": 1798144610.146888,
 "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798159601.4624906,
 "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798159601.464346,
-"https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798159601.4645512
+"https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798159601.4645512,
+"https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798182450.7038815,
+"https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798182450.707821,
+"https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1798182450.7081654,
+"https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": 1798182450.7081993,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1798182450.708209,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": 1798182450.7082112,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1798182450.7082124,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": 1798182450.7082143
 },
 "sent_titles": [
 [
