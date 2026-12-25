@@ -1,18 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797583985.9431708,
-"https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797583985.9454615,
-"https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": 1797583985.9456542,
-"https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": 1797583985.9458394,
-"https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": 1797583985.9460979,
-"https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/": 1797583985.9462693,
-"https://thedefiant.io/converge/regulation/european-council-appoints-hern-ndez-de-cos-to-lead-ecb": 1797583985.9465525,
-"https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock": 1797583985.9466996,
-"https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused": 1797583985.9468684,
-"https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident": 1797583985.9470143,
-"https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt": 1797583985.947148,
-"https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates": 1797583985.9472656,
-"https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5": 1797583985.94744,
 "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9155064,
 "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9177988,
 "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797608220.9179757,
@@ -592,17 +579,16 @@
 "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": 1798182450.708209,
 "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": 1798182450.7082112,
 "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": 1798182450.7082124,
-"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": 1798182450.7082143
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": 1798182450.7082143,
+"https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798210000.8764124,
+"https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798210000.8793166,
+"https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798210000.8795958,
+"https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp": 1798210000.8796365,
+"https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/": 1798210000.879901,
+"https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/": 1798210000.8802512,
+"https://cryptoslate.com/defi-us-government-competition/": 1798210000.8806648
 },
 "sent_titles": [
-[
-"THORChain Says It Halted Ethereum Double-Spend Attempt",
-1797583990.0550473
-],
-[
-"Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-1797583993.875096
-],
 [
 "OKX credits regulated derivatives for its European volume surge",
 1797608224.498179
