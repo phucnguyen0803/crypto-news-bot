@@ -1,38 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797669674.3347728,
-"https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": 1797669674.3348076,
-"https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/": 1797669674.3370724,
-"https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/": 1797669674.3373976,
-"https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions": 1797669674.3376844,
-"https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights": 1797669674.3378468,
-"https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal": 1797669674.33802,
-"https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": 1797669674.3382227,
-"https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee": 1797669674.338227,
-"https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob": 1797669674.3382287,
-"https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics": 1797669674.3382304,
-"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers": 1797669674.338234,
-"https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations": 1797669674.3382366,
-"https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": 1797669674.3382382,
-"https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail": 1797669674.3382397,
-"https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering": 1797669674.3382413,
-"https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors": 1797669674.3382425,
-"https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms": 1797669674.3382437,
-"https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026": 1797669674.3382454,
-"https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers": 1797669674.3382468,
-"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": 1797669674.3382485,
-"https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": 1797669674.33825,
-"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": 1797669674.3382506,
-"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": 1797669674.3382516,
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm": 1797669674.3382525,
-"https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm": 1797669674.3382533,
-"https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm": 1797669674.338254,
-"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm": 1797669674.338255,
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm": 1797669674.3382556,
-"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm": 1797669674.3382564,
-"https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": 1797669674.338257,
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1797669674.3382576,
-"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm": 1797669674.3382585,
 "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained": 1797691428.6515007,
 "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797706498.7739315,
 "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027": 1797706498.7761781,
@@ -498,7 +465,11 @@
 "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/": 1798244314.1301088,
 "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": 1798244314.130448,
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea": 1798266028.689991,
-"https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": 1798266028.6900408
+"https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": 1798266028.6900408,
+"https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798292008.1768792,
+"https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/": 1798292008.180455,
+"https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/": 1798292008.1808133,
+"https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/": 1798292008.181164
 },
 "sent_titles": [
 [
@@ -584,6 +555,10 @@
 [
 "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
 1798229808.8166425
+],
+[
+"EU’s MiCA crypto register shows cracks 2 years after rollout",
+1798292011.5603108
 ]
 ],
 "initialized": true
