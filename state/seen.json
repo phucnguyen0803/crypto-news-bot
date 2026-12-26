@@ -1,19 +1,5 @@
 {
 "seen": {
-"https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797706498.7739315,
-"https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027": 1797706498.7761781,
-"https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/": 1797706498.7763574,
-"https://cryptoslate.com/trump-stablecoin-reserve-interest/": 1797706498.776635,
-"https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/": 1797706498.7769804,
-"https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/": 1797706498.7773204,
-"https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits": 1797706498.7775488,
-"https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": 1797717427.9095454,
-"https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/": 1797717427.9120498,
-"https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/": 1797717427.91233,
-"https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet": 1797717427.9126267,
-"https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": 1797717427.9128034,
-"https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": 1797717427.9128082,
-"https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": 1797717427.9128296,
 "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": 1797727454.4877508,
 "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit": 1797727454.4897857,
 "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers": 1797727454.489895,
@@ -501,13 +487,12 @@
 "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm": 1798309300.0370314,
 "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm": 1798309300.0370324,
 "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": 1798309300.0370333,
-"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1798309300.0370345
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1798309300.0370345,
+"https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": 1798323259.0252676,
+"https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": 1798323259.0279524,
+"https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/": 1798323259.0281975
 },
 "sent_titles": [
-[
-"Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
-1797706501.3322973
-],
 [
 "EU Escalates MiCA Cases Against Poland and Romania",
 1797765260.4757621
