@@ -1,6 +1,5 @@
 {
 "seen": {
-"https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained": 1797691428.6515007,
 "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": 1797706498.7739315,
 "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027": 1797706498.7761781,
 "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/": 1797706498.7763574,
@@ -469,13 +468,42 @@
 "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798292008.1768792,
 "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/": 1798292008.180455,
 "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/": 1798292008.1808133,
-"https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/": 1798292008.181164
+"https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/": 1798292008.181164,
+"https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798309300.032009,
+"https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798309300.0348656,
+"https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798309300.0348797,
+"https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": 1798309300.0351543,
+"https://decrypt.co/385526/every-ai-tool-you-need-2027": 1798309300.0353873,
+"https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/": 1798309300.035591,
+"https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/": 1798309300.0359073,
+"https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/": 1798309300.0362191,
+"https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/": 1798309300.0366445,
+"https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": 1798309300.0369923,
+"https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee": 1798309300.0369964,
+"https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob": 1798309300.0369985,
+"https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics": 1798309300.0370004,
+"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers": 1798309300.0370045,
+"https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations": 1798309300.0370076,
+"https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting": 1798309300.0370102,
+"https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail": 1798309300.0370123,
+"https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering": 1798309300.0370138,
+"https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors": 1798309300.0370154,
+"https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms": 1798309300.0370173,
+"https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026": 1798309300.0370185,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": 1798309300.0370212,
+"https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": 1798309300.0370233,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": 1798309300.0370245,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": 1798309300.0370255,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm": 1798309300.037027,
+"https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm": 1798309300.0370278,
+"https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm": 1798309300.0370288,
+"https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm": 1798309300.0370305,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm": 1798309300.0370314,
+"https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm": 1798309300.0370324,
+"https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": 1798309300.0370333,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm": 1798309300.0370345
 },
 "sent_titles": [
-[
-"Panoptic Halts V2 Options Markets After Funds Drained",
-1797691431.940549
-],
 [
 "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
 1797706501.3322973
