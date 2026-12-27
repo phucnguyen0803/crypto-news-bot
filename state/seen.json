@@ -1,23 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.782418,
-"https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846649,
-"https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846692,
-"https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": 1797797453.7846785,
-"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": 1797797453.7848728,
-"https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months": 1797797453.7850356,
-"https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/": 1797797453.785254,
-"https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/": 1797797453.7854974,
-"https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/": 1797797453.7857506,
-"https://cryptoslate.com/token-launch-2027-fewer-exchanges/": 1797797453.7859979,
-"https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/": 1797797453.7863073,
-"https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/": 1797797453.7865338,
-"https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/": 1797797453.7865362,
-"https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack": 1797797453.786538,
-"https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now": 1797797453.7866948,
-"https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore": 1797797453.7868595,
-"https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china": 1797797453.7869837,
-"https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum": 1797797453.7871053,
 "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797809859.6650498,
 "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797809859.667319,
 "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797809859.6675444,
@@ -524,17 +506,20 @@
 "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/": 1798400202.9733062,
 "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill": 1798400202.9737337,
 "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial": 1798400202.9738927,
-"https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate": 1798400202.9740767
+"https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate": 1798400202.9740767,
+"https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": 1798413365.9745893,
+"https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/": 1798413365.9768941,
+"https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/": 1798413365.9771385,
+"https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/": 1798413365.9773436,
+"https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/": 1798413365.9775598,
+"https://thedefiant.io/frontier/regulation/trump-says-he-won-t-sign-china-chip-export-bill": 1798413365.9777718,
+"https://thedefiant.io/news/hacks/austin-griffith-reports-clawd-wallet-drain-flags-github-risk": 1798413365.9779391,
+"https://thedefiant.io/news/markets/usdc-falls-below-half-of-solana-s-stablecoin-market": 1798413365.9780738,
+"https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach": 1798413365.9782622,
+"https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll": 1798413365.9783995,
+"https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits": 1798413365.9785125
 },
 "sent_titles": [
-[
-"North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-1797797456.53519
-],
-[
-"MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
-1797797461.618321
-],
 [
 "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
 1797846307.6618862
