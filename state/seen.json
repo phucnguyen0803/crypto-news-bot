@@ -1,14 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797765258.0353363,
-"https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797765258.0387497,
-"https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/": 1797765258.0389678,
-"https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/": 1797765258.0393577,
-"https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/": 1797765258.0398269,
-"https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/": 1797765258.040157,
-"https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning": 1797765258.0404844,
-"https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania": 1797765258.0406744,
-"https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests": 1797765258.0408728,
 "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.782418,
 "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846649,
 "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797797453.7846692,
@@ -515,13 +506,17 @@
 "https://thedefiant.io/frontier/ai/anthropic-s-biology-catalog-flags-patent-applications": 1798357782.0569282,
 "https://thedefiant.io/news/blockchains/teku-ships-required-update-for-ethereum-s-jan-7-fork": 1798357782.0570455,
 "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc": 1798357782.0571687,
-"https://thedefiant.io/frontier/ai/ai-agents-posed-as-air-force-colonel-to-register-on-dod-platform-report-says": 1798357782.0572803
+"https://thedefiant.io/frontier/ai/ai-agents-posed-as-air-force-colonel-to-register-on-dod-platform-report-says": 1798357782.0572803,
+"https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798383442.8865411,
+"https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798383442.88923,
+"https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/": 1798383442.8894954,
+"https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/": 1798383442.8898215,
+"https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/": 1798383442.890088,
+"https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/": 1798383442.8903518,
+"https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales": 1798383442.8906174,
+"https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack": 1798383442.8907778
 },
 "sent_titles": [
-[
-"EU Escalates MiCA Cases Against Poland and Romania",
-1797765260.4757621
-],
 [
 "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
 1797797456.53519
@@ -597,6 +592,10 @@
 [
 "EU’s MiCA crypto register shows cracks 2 years after rollout",
 1798292011.5603108
+],
+[
+"Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+1798383448.2923684
 ]
 ],
 "initialized": true
