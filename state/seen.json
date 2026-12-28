@@ -1,14 +1,5 @@
 {
 "seen": {
-"https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": 1797809859.6650498,
-"https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": 1797809859.667319,
-"https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/": 1797809859.6675444,
-"https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger": 1797809859.6678154,
-"https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments": 1797809859.6679764,
-"https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold": 1797809859.6681528,
-"https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains": 1797809859.6683717,
-"https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797820865.921098,
-"https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote": 1797820865.924815,
 "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797846304.2801383,
 "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1797846304.2830656,
 "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": 1797846304.2832596,
@@ -517,7 +508,11 @@
 "https://thedefiant.io/news/markets/usdc-falls-below-half-of-solana-s-stablecoin-market": 1798413365.9780738,
 "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach": 1798413365.9782622,
 "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll": 1798413365.9783995,
-"https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits": 1798413365.9785125
+"https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits": 1798413365.9785125,
+"https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798426682.129958,
+"https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888": 1798426682.132365,
+"https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months": 1798426682.1325614,
+"https://thedefiant.io/news/defi/curve-dao-opens-six-votes-to-soft-pause-100-pools": 1798426682.1325667
 },
 "sent_titles": [
 [
@@ -599,6 +594,10 @@
 [
 "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
 1798400209.7151833
+],
+[
+"Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+1798426685.7901683
 ]
 ],
 "initialized": true
