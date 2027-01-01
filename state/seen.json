@@ -1,8 +1,5 @@
 {
 "seen": {
-"https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/": 1798159601.4624906,
-"https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/": 1798159601.464346,
-"https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/": 1798159601.4645512,
 "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798182450.7038815,
 "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": 1798182450.707821,
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": 1798182450.7081654,
@@ -504,13 +501,24 @@
 "https://thedefiant.io/news/blockchains/ethereum-devnet-tests-cut-block-copies-on-slow-links": 1798759597.049866,
 "https://thedefiant.io/news/markets/coinank-logs-643m-in-crypto-short-liquidations-in-24-hours": 1798759597.0498672,
 "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise": 1798759597.0498688,
-"https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": 1798759597.049884
+"https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": 1798759597.049884,
+"https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers": 1798775870.2736182,
+"https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026": 1798775870.2736235,
+"https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act": 1798775870.2736256,
+"https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": 1798775870.2736337,
+"https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": 1798775870.2758434,
+"https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/": 1798775870.2761395,
+"https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018": 1798775870.2764215,
+"https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model": 1798775870.2765627,
+"https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17": 1798775870.276735,
+"https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss": 1798775870.276924,
+"https://thedefiant.io/frontier/ai/claude-5-6-gives-shorter-less-informative-replies-in-test": 1798775870.2770662,
+"https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off": 1798775870.2772064,
+"https://thedefiant.io/news/regulation/el-salvador-s-bitcoin-reserve-grew-but-daily-buys-aren-t-proven": 1798775870.277345,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": 1798775870.2775524,
+"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": 1798775870.2775533
 },
 "sent_titles": [
-[
-"Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-1798159604.7912211
-],
 [
 "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
 1798229808.8166425
