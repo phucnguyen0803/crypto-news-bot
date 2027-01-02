@@ -1,9 +1,5 @@
 {
 "seen": {
-"https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798292008.1768792,
-"https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/": 1798292008.180455,
-"https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/": 1798292008.1808133,
-"https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/": 1798292008.181164,
 "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798309300.032009,
 "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798309300.0348656,
 "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": 1798309300.0348797,
@@ -555,13 +551,42 @@
 "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach": 1798878556.572615,
 "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools": 1798878556.572769,
 "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll": 1798878556.5729084,
-"https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": 1798878556.5729244
+"https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": 1798878556.5729244,
+"https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798904726.1081777,
+"https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": 1798904726.1105807,
+"https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained": 1798904726.1106062,
+"https://cryptoslate.com/could-gravitational-waves-finish-an-infinite-calculation-in-two-seconds/": 1798904726.1108415,
+"https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/": 1798904726.111095,
+"https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/": 1798904726.1113815,
+"https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/": 1798904726.111632,
+"https://cryptoslate.com/bitcoin-18-genesis-block-bailout/": 1798904726.112041,
+"https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/": 1798904726.112514,
+"https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/": 1798904726.1127486,
+"https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/": 1798904726.113228,
+"https://thedefiant.io/frontier/technology/ddr4-and-ddr5-memory-chip-spot-prices-slide-at-year-end": 1798904726.1132321,
+"https://thedefiant.io/frontier/markets/tesla-reports-record-quarterly-and-annual-deliveries": 1798904726.1134334,
+"https://thedefiant.io/frontier/ai/grok-5-beta-rollout-reaches-more-ultra-subscribers": 1798904726.113608,
+"https://thedefiant.io/news/defi/morpho-s-tvl-rose-49-as-defi-tvl-fell-46-through-dec-21": 1798904726.1137476,
+"https://thedefiant.io/news/blockchains/tracked-crypto-atms-fell-31-globally-by-dec-1-2026": 1798904726.1139646,
+"https://thedefiant.io/frontier/ai/openai-to-retire-gpt-4o-and-gpt-4-1-from-api-on-jan-14": 1798904726.1141307,
+"https://thedefiant.io/news/security/ethereum-raises-post-quantum-bug-bounty-cap-to-5-million": 1798904726.1143005,
+"https://thedefiant.io/frontier/ai/openai-says-codex-sent-code-despite-analytics-opt-out": 1798904726.1144855,
+"https://thedefiant.io/frontier/ai/dyalith-reports-deepseek-run-on-volta-without-cuda-libraries": 1798904726.1146867,
+"https://thedefiant.io/news/markets/bitcoin-ether-erase-year-end-rally-in-new-year-selloff": 1798904726.1148767,
+"https://thedefiant.io/frontier/technology/zapier-urges-users-to-replace-keys-pasted-into-zaps": 1798904726.1150138,
+"https://thedefiant.io/news/regulation/trump-crypto-records-in-focus-ahead-of-democratic-house-takeover": 1798904726.1151748,
+"https://thedefiant.io/news/markets/bitcoin-and-ether-slide-amid-renewed-strikes-on-iran": 1798904726.1153824,
+"https://thedefiant.io/news/blockchains/celo-led-tracked-ethereum-l2s-in-2026-daily-active-addresses": 1798904726.1155295,
+"https://thedefiant.io/news/markets/ton-s-gram-falls-to-lowest-price-since-october-2021": 1798904726.1156838,
+"https://thedefiant.io/converge/tradfi-and-fintech/bitwise-targets-jan-11-for-xrp-etp-retail-trading-on-borsa-italiana": 1798904726.1158314,
+"https://thedefiant.io/news/tokens/world-assets-raises-25-5m-with-wld-backed-loan-token-sales": 1798904726.1160038,
+"https://thedefiant.io/news/markets/bitcoin-ends-2026-about-35-below-q2-mining-cost-estimate": 1798904726.1161816,
+"https://thedefiant.io/frontier/infrastructure/sharon-ai-s-sydney-gpu-cluster-goes-live-for-esds": 1798904726.116357,
+"https://thedefiant.io/frontier/ai/compressed-qwen4-35b-runs-on-8-gb-m1-macbook-in-test": 1798904726.1165414,
+"https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether": 1798904726.1167183,
+"https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": 1798904726.1167378
 },
 "sent_titles": [
-[
-"EU’s MiCA crypto register shows cracks 2 years after rollout",
-1798292011.5603108
-],
 [
 "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
 1798383448.2923684
